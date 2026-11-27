@@ -1,0 +1,10 @@
+{
+  "name": "metriclens-frontend",
+  "private": true,
+  "description": "Builds the minified production bundle for MetricLens (no source maps).",
+  "scripts": {
+    "build": "esbuild frontend/js/main.js --bundle --minify --format=esm --target=es2020 --legal-comments=none --outfile=frontend/dist/app.js && esbuild frontend/css/styles.css --minify --outfile=frontend/dist/app.css",
+    "test": "node --test tests/frontend.test.mjs"
+  },
+  "devDependencies": { "esbuild": "^0.24.0" }
+}

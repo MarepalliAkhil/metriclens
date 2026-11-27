@@ -1,0 +1,61 @@
+product_id,product_name,category,price
+P001,Wireless Earbuds,Electronics,212.44
+P002,4K Monitor,Electronics,153.8
+P003,Smart Speaker,Electronics,227.25
+P004,Power Bank,Electronics,199.04
+P005,Mechanical Keyboard,Electronics,93.48
+P006,Webcam HD,Electronics,247.73
+P007,Fitness Tracker,Electronics,210.2
+P008,Bluetooth Speaker,Electronics,214.56
+P009,USB-C Hub,Electronics,99.42
+P010,Gaming Mouse,Electronics,155.82
+P011,Air Fryer,Home & Kitchen,86.15
+P012,Espresso Maker,Home & Kitchen,
+P013,Cookware Set,Home & Kitchen,115.16
+P014,Robot Vacuum,Home & Kitchen,134.17
+P015,Blender Pro,Home & Kitchen,93.86
+P016,Knife Set,Home & Kitchen,70.89
+P017,Duvet Cover,Home & Kitchen,105.67
+P018,Desk Lamp,Home & Kitchen,53.53
+P019,Storage Bins,Home & Kitchen,134.69
+P020,Electric Kettle,Home & Kitchen,113.86
+P021,Running Shoes,Fashion,104.83
+P022,Denim Jacket,Fashion,69.52
+P023,Wool Sweater,Fashion,123.44
+P024,Leather Wallet,Fashion,116.65
+P025,Sunglasses,Fashion,106.61
+P026,Backpack,Fashion,55.53
+P027,Trench Coat,Fashion,79.34
+P028,Cotton Tee 3-pack,Fashion,42.33
+P029,Silk Scarf,Fashion,52.0
+P030,Sneakers Classic,Fashion,98.27
+P031,Vitamin C Serum,Beauty,56.28
+P032,Hydrating Cream,Beauty,66.86
+P033,Matte Lipstick Set,Beauty,36.38
+P034,Hair Dryer Pro,Beauty,38.5
+P035,Perfume 50ml,Beauty,43.2
+P036,Sunscreen SPF50,Beauty,29.9
+P037,Face Mask Pack,Beauty,27.07
+P038,Makeup Brush Set,Beauty,43.5
+P039,Shampoo Bundle,Beauty,31.68
+P040,Beard Trimmer,Beauty,52.72
+P041,Yoga Mat,Sports,
+P042,Dumbbell Set,Sports,87.5
+P043,Trekking Poles,Sports,78.39
+P044,Cycling Helmet,Sports,51.73
+P045,Water Bottle,Sports,87.47
+P046,Resistance Bands,Sports,85.58
+P047,Tennis Racket,Sports,56.89
+P048,Camping Tent,Sports,50.07
+P049,Swim Goggles,Sports,77.17
+P050,Football,Sports,39.86
+P051,Data Science Handbook,Books,19.2
+P052,Mystery Box Set,Books,13.42
+P053,Cooking Classics,Books,36.81
+P054,Business Strategy,Books,33.15
+P055,Kids Stories,Books,34.35
+P056,Travel Atlas,Books,36.62
+P057,Python Cookbook,Books,26.97
+P058,Poetry Anthology,Books,30.26
+P059,History of Art,Books,17.39
+P060,Sci-Fi Omnibus,Books,16.64
